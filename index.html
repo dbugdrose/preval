@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/styles/styles.css">
+</head>
+
+<body>
+    <main>
+    <div class="container">
+        <div class="row d-flex justify-content-center mt-5">
+            <section class="col-lg-6 col-md-10 col-sm-12 text-bg-light p-3 paper mt-5">
+                <h1 class="text-center">Grocery List</h1>
+                <div class="d-flex justify-content-around"><input type="text"
+                        placeholder="grocery item here" id="userInput"><button type="button" id="addToListBtn" class="btn btn-lg btn-light rounded-5 border-danger">Add to
+                        Grocery List</button>
+                </div>
+                <div class="row mt-4">
+                    <section class="col-lg-7 col-md-7 col-sm-12">
+                        <article id="groceryParent" class="groceryParent">
+                        </article>
+                    </section>
+                    <section class="col-lg-5 col-md-5 col-sm-12 text-center stickynote">
+                        <button id="randomBtn" class="btn btn-warning rounded-5 border-danger btn mt-3">Random Reminder</button>
+                        <article id="randomParent">
+
+                        </article>
+                    </section>
+                </div>
+            </section>
+        </div>
+    </div>
+</main>
+
+
+    <script type="module" src="/scripts/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+body {
+    background-image: url(/assets/grocery-store-1920-x-1080-background-ca4ksc5m7j9y7kon.jpg);
+    background-size: cover;
+    font-family: "Sour Gummy", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.paper-parent {
+        min-height: 100vh;
+}
+
+.paper {
+    transform: rotate(5deg);
+    min-height: 400px;
+    box-shadow: 5px 5px 15px #000000;
+    height: 100%;
+    background-image: url("/assets/10169736.jpg");
+    background-size: cover;
+
+}
+
+.paper:hover {
+transform: rotate(0deg);
+transition: ease-in-out;
+}
+
+.groceryParent {
+overflow-y: scroll;
+height: 200px;
+}
+
+.stickynote {
+    background-color: rgb(255, 187, 61);
+    box-shadow: 5px 5px 15px #000000;
+    transform: rotate(350deg);
+
+}
+
+@media (max-width: 768px) {
+    .paper {
+    transform: none;
+    }
+}
